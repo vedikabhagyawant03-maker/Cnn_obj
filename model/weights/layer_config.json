@@ -1,0 +1,174 @@
+{
+  "model": "tiny-yolo-v2",
+  "input_size": 416,
+  "num_classes": 20,
+  "anchors": [
+    [
+      1.08,
+      1.19
+    ],
+    [
+      3.42,
+      4.41
+    ],
+    [
+      6.63,
+      11.38
+    ],
+    [
+      9.42,
+      5.11
+    ],
+    [
+      16.62,
+      10.52
+    ]
+  ],
+  "num_layers": 9,
+  "layers": [
+    {
+      "layer_id": 0,
+      "name": "conv1",
+      "type": "conv",
+      "in_channels": 3,
+      "out_channels": 16,
+      "kernel_size": 3,
+      "stride": 1,
+      "pool": true,
+      "activation": "leaky",
+      "scale": 0.003497363766655326,
+      "weight_file": "layer_00_w.bin",
+      "bias_file": "layer_00_b.bin",
+      "weight_size_bytes": 432,
+      "bias_size_bytes": 64
+    },
+    {
+      "layer_id": 1,
+      "name": "conv2",
+      "type": "conv",
+      "in_channels": 16,
+      "out_channels": 32,
+      "kernel_size": 3,
+      "stride": 1,
+      "pool": true,
+      "activation": "leaky",
+      "scale": 0.006981537211686373,
+      "weight_file": "layer_01_w.bin",
+      "bias_file": "layer_01_b.bin",
+      "weight_size_bytes": 4608,
+      "bias_size_bytes": 128
+    },
+    {
+      "layer_id": 2,
+      "name": "conv3",
+      "type": "conv",
+      "in_channels": 32,
+      "out_channels": 64,
+      "kernel_size": 3,
+      "stride": 1,
+      "pool": true,
+      "activation": "leaky",
+      "scale": 0.006922571454197168,
+      "weight_file": "layer_02_w.bin",
+      "bias_file": "layer_02_b.bin",
+      "weight_size_bytes": 18432,
+      "bias_size_bytes": 256
+    },
+    {
+      "layer_id": 3,
+      "name": "conv4",
+      "type": "conv",
+      "in_channels": 64,
+      "out_channels": 128,
+      "kernel_size": 3,
+      "stride": 1,
+      "pool": true,
+      "activation": "leaky",
+      "scale": 0.008570275269448757,
+      "weight_file": "layer_03_w.bin",
+      "bias_file": "layer_03_b.bin",
+      "weight_size_bytes": 73728,
+      "bias_size_bytes": 512
+    },
+    {
+      "layer_id": 4,
+      "name": "conv5",
+      "type": "conv",
+      "in_channels": 128,
+      "out_channels": 256,
+      "kernel_size": 3,
+      "stride": 1,
+      "pool": true,
+      "activation": "leaky",
+      "scale": 0.011056947521865368,
+      "weight_file": "layer_04_w.bin",
+      "bias_file": "layer_04_b.bin",
+      "weight_size_bytes": 294912,
+      "bias_size_bytes": 1024
+    },
+    {
+      "layer_id": 5,
+      "name": "conv6",
+      "type": "conv",
+      "in_channels": 256,
+      "out_channels": 512,
+      "kernel_size": 3,
+      "stride": 1,
+      "pool": true,
+      "activation": "leaky",
+      "scale": 0.009996101260185242,
+      "weight_file": "layer_05_w.bin",
+      "bias_file": "layer_05_b.bin",
+      "weight_size_bytes": 1179648,
+      "bias_size_bytes": 2048
+    },
+    {
+      "layer_id": 6,
+      "name": "conv7",
+      "type": "conv",
+      "in_channels": 512,
+      "out_channels": 1024,
+      "kernel_size": 3,
+      "stride": 1,
+      "pool": false,
+      "activation": "leaky",
+      "scale": 0.01039830595254898,
+      "weight_file": "layer_06_w.bin",
+      "bias_file": "layer_06_b.bin",
+      "weight_size_bytes": 4718592,
+      "bias_size_bytes": 4096
+    },
+    {
+      "layer_id": 7,
+      "name": "conv8",
+      "type": "conv",
+      "in_channels": 1024,
+      "out_channels": 1024,
+      "kernel_size": 3,
+      "stride": 1,
+      "pool": false,
+      "activation": "leaky",
+      "scale": 0.011394794099032879,
+      "weight_file": "layer_07_w.bin",
+      "bias_file": "layer_07_b.bin",
+      "weight_size_bytes": 9437184,
+      "bias_size_bytes": 4096
+    },
+    {
+      "layer_id": 8,
+      "name": "conv9",
+      "type": "conv",
+      "in_channels": 1024,
+      "out_channels": 125,
+      "kernel_size": 1,
+      "stride": 1,
+      "pool": false,
+      "activation": "linear",
+      "scale": 0.00870004203170538,
+      "weight_file": "layer_08_w.bin",
+      "bias_file": "layer_08_b.bin",
+      "weight_size_bytes": 128000,
+      "bias_size_bytes": 500
+    }
+  ]
+}

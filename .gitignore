@@ -1,0 +1,45 @@
+# Vivado Project files
+*.log
+*.jou
+*.str
+*.zip
+*.xpr
+*.pb
+*.bit
+*.hwh
+*.xsa
+.Xil/
+*.cache/
+*.hw/
+*.ip_user_files/
+*.runs/
+*.sim/
+*.gen/
+
+# Python artifacts
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+env/
+venv/
+.venv/
+pip-log.txt
+pip-delete-this-directory.txt
+.tox/
+.coverage
+.cache
+nosetests.xml
+coverage.xml
+*.cover
+.hypothesis/
+
+# Model & Local Weights
+# (Typically you don't share large binary weights on Git, but for a 15MB model it's okay)
+# model/weights/
+
+# OS files
+.DS_Store
+Thumbs.db
+desktop.ini
